@@ -1,0 +1,22 @@
+.btn-sm { padding: 8px 16px; font-size: .9rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; display: flex; flex-direction: column; }
+.card-pic { display: block; aspect-ratio: 4 / 3; background: var(--line); }
+.card-pic img { width: 100%; height: 100%; object-fit: cover; }
+.card-body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card-body h3 { font-size: 1.2rem; }
+.card-body h3 a { text-decoration: none; }
+.card-body p { color: var(--muted); font-size: .92rem; flex: 1; }
+.card-row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.price { font-weight: 700; font-size: 1.1rem; }
+
+#toast { position: fixed; bottom: 20px; left: 50%; transform: translate(-50%, 90px);
+         background: var(--ink); color: #fff; padding: 10px 20px; border-radius: 99px;
+         z-index: 40; transition: transform .25s; }
+#toast.on { transform: translate(-50%, 0); }
+
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s, transform .6s; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
